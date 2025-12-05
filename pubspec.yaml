@@ -1,0 +1,39 @@
+name: ukl_mobile 
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  carousel_slider: ^5.1.1
+  image_picker: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/bookSplash.png
+    - assets/gerbangWaktu.jpeg
+    - assets/melodiHati.jpeg
+    - assets/belajarKode.jpeg
+    - assets/bayanganKegelapan.jpeg
+    - assets/sagaNegeriAwan.jpeg
+    - assets/siKancil.jpeg
+    - assets/romanPicisan.jpeg
+    - assets/cyberAlgo.jpeg
+    - assets/algorithmQuest.jpeg
+    - assets/bookLogin.png
+    - assets/bookBuka.png
+    - assets/malikah.jpg
+    - assets/bookCover.png
